@@ -16,7 +16,7 @@ Gado-Gado Jakarta — crisp blanched vegetables, fried tofu and tempeh, soft lon
 python3 main.py
 ```
 
-`main.py` uses only the Python standard library. It prints the full recipe (700 words) to stdout and, when `$MAKEFUN_OUTPUT_DIR` is set, writes the same text to `entry.txt` there. Output is fixed text, so every run is identical.
+`main.py` uses only the Python standard library. It prints the full recipe (175 words) to stdout and, when `$MAKEFUN_OUTPUT_DIR` is set, writes the same text to `entry.txt` there. Output is fixed text, so every run is identical.
 
 ## Judge
 
@@ -25,4 +25,4 @@ A judge model compares recipes two at a time, weighing clarity, authenticity, an
 ## Local test
 
 - `python3 main.py` exits 0; two runs produce byte-identical output (deterministic).
-- With `MAKEFUN_OUTPUT_DIR` set, `entry.txt` matches stdout exactly (3856 bytes).
+- With `MAKEFUN_OUTPUT_DIR` set, `entry.txt` matches stdout exactly (974 bytes, 970 characters — inside the competition's 1–1000 character gate).
